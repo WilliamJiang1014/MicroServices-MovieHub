@@ -1,0 +1,257 @@
+[
+  {
+    "id": 0,
+    "title": "Dune",
+    "year": 2021,
+    "director": "Denis Villeneuve",
+    "cast": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac",
+    "genre": "Adventure",
+    "plot": "A young heir must navigate a struggle for control of a desert planet.",
+    "values": [
+      8,
+      7.8,
+      83,
+      74
+    ],
+    "series": false,
+    "note": "The slow pace gives the desert and its politics room to unfold. Try Arrival for another first encounter from the same director."
+  },
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "cast": "Matthew McConaughey, Anne Hathaway",
+    "genre": "Drama",
+    "plot": "Explorers travel through a wormhole to find a new home for humanity.",
+    "values": [
+      8.7,
+      8.5,
+      73,
+      74
+    ],
+    "series": false,
+    "note": "The scale is cosmic, but a father’s promise to his daughter drives the story."
+  },
+  {
+    "id": 2,
+    "title": "Arrival",
+    "year": 2016,
+    "director": "Denis Villeneuve",
+    "cast": "Amy Adams, Jeremy Renner",
+    "genre": "Drama",
+    "plot": "A linguist is asked to communicate with visitors from another world.",
+    "values": [
+      7.9,
+      7.6,
+      94,
+      81
+    ],
+    "series": false,
+    "note": "A quiet puzzle about language, memory and the choices we make."
+  },
+  {
+    "id": 3,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "director": "Denis Villeneuve",
+    "cast": "Ryan Gosling, Harrison Ford",
+    "genre": "Mystery",
+    "plot": "An investigator uncovers a secret that calls his memories into question.",
+    "values": [
+      8,
+      7.6,
+      88,
+      81
+    ],
+    "series": false,
+    "note": "Long silences and neon cityscapes give this detective story its distinctive rhythm."
+  },
+  {
+    "id": 4,
+    "title": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "cast": "Leonardo DiCaprio, Elliot Page",
+    "genre": "Thriller",
+    "plot": "A team enters a series of shared dreams to plant an idea.",
+    "values": [
+      8.8,
+      8.4,
+      87,
+      74
+    ],
+    "series": false,
+    "note": "A heist where every layer of the dream changes the rules."
+  },
+  {
+    "id": 5,
+    "title": "The Martian",
+    "year": 2015,
+    "director": "Ridley Scott",
+    "cast": "Matt Damon, Jessica Chastain",
+    "genre": "Adventure",
+    "plot": "An astronaut stranded on Mars improvises a way to survive.",
+    "values": [
+      8,
+      7.7,
+      91,
+      80
+    ],
+    "series": false,
+    "note": "Practical problem solving and dry humor take center stage on Mars."
+  },
+  {
+    "id": 6,
+    "title": "Tenet",
+    "year": 2020,
+    "director": "Christopher Nolan",
+    "cast": "John David Washington, Robert Pattinson",
+    "genre": "Action",
+    "plot": "A mysterious technology changes the direction of time.",
+    "values": [
+      7.3,
+      7.2,
+      69,
+      69
+    ],
+    "series": false,
+    "note": "Watch for the same event unfolding in opposite directions."
+  },
+  {
+    "id": 7,
+    "title": "The Matrix",
+    "year": 1999,
+    "director": "Lana Wachowski",
+    "cast": "Keanu Reeves, Carrie-Anne Moss",
+    "genre": "Action",
+    "plot": "A programmer begins to question the world he knows.",
+    "values": [
+      8.7,
+      8.2,
+      83,
+      73
+    ],
+    "series": false,
+    "note": "A fast-paced mix of martial arts and philosophical questions about reality."
+  },
+  {
+    "id": 8,
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "cast": "Timothée Chalamet, Zendaya",
+    "genre": "Adventure",
+    "plot": "A young leader faces a choice between love and a promised destiny.",
+    "values": [
+      8.5,
+      8.1,
+      92,
+      79
+    ],
+    "series": false,
+    "note": "The sequel moves from survival to the costs of leadership."
+  },
+  {
+    "id": 9,
+    "title": "Dune",
+    "year": 1984,
+    "director": "David Lynch",
+    "cast": "Kyle MacLachlan, Francesca Annis",
+    "genre": "Adventure",
+    "plot": "Two noble houses clash over a precious resource.",
+    "values": [
+      6.3,
+      6.2,
+      37,
+      41
+    ],
+    "series": false,
+    "note": "An earlier take on Arrakis with surreal imagery and elaborate costumes."
+  },
+  {
+    "id": 10,
+    "title": "Ex Machina",
+    "year": 2014,
+    "director": "Alex Garland",
+    "cast": "Alicia Vikander, Domhnall Gleeson",
+    "genre": "Drama",
+    "plot": "A developer is invited to test an artificial intelligence.",
+    "values": [
+      7.7,
+      7.6,
+      92,
+      78
+    ],
+    "series": false,
+    "note": "A tense conversation in an isolated house becomes a test of who controls whom."
+  },
+  {
+    "id": 11,
+    "title": "Gravity",
+    "year": 2013,
+    "director": "Alfonso Cuarón",
+    "cast": "Sandra Bullock, George Clooney",
+    "genre": "Thriller",
+    "plot": "Two astronauts try to return home after a collision in orbit.",
+    "values": [
+      7.7,
+      7.2,
+      96,
+      96
+    ],
+    "series": false,
+    "note": "Long takes make even a short trip through space feel precarious."
+  },
+  {
+    "id": 12,
+    "title": "Dark",
+    "year": 2017,
+    "director": "Baran bo Odar",
+    "cast": "Louis Hofmann, Lisa Vicari",
+    "genre": "Mystery",
+    "plot": "A disappearance exposes a time loop connecting four families in a small town.",
+    "values": [
+      8.7,
+      8.4,
+      95,
+      72
+    ],
+    "series": true,
+    "note": "A puzzle for viewers who enjoy tracking relationships across generations."
+  },
+  {
+    "id": 13,
+    "title": "The Expanse",
+    "year": 2015,
+    "director": "Mark Fergus, Hawk Ostby",
+    "cast": "Steven Strait, Dominique Tipper",
+    "genre": "Adventure",
+    "plot": "A missing person investigation pulls a spaceship crew into a conflict across the solar system.",
+    "values": [
+      8.5,
+      8.1,
+      95,
+      72
+    ],
+    "series": true,
+    "note": "Political conflict plays out through the crew of a single ship."
+  },
+  {
+    "id": 14,
+    "title": "Severance",
+    "year": 2022,
+    "director": "Dan Erickson",
+    "cast": "Adam Scott, Britt Lower",
+    "genre": "Thriller",
+    "plot": "Office workers discover the cost of separating their memories of work and home.",
+    "values": [
+      8.7,
+      8.4,
+      97,
+      83
+    ],
+    "series": true,
+    "note": "A workplace mystery that turns ordinary office rituals into something unsettling."
+  }
+]
